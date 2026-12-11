@@ -111,3 +111,19 @@ For manual verification, test multiple selections, dialogs, overlapping windows,
 ## Licence
 
 Winverter2 is licensed under the **GNU General Public License, version 2 only** (`GPL-2.0-only`). See [LICENSE](LICENSE) for the complete terms.
+
+## Starting Winverter2 automatically with Windows
+
+Winverter2 deliberately does not include a mechanism to register itself as a startup application. I'm not a fan of applications doing this themselves and prefer to leave that decision in the hands of the user.
+
+However, configuring Winverter2 to start automatically when you log in to Windows is straightforward:
+
+* Right-click the Windows Start button.
+* Select `Run`.
+* In the Run dialog, enter `shell:startup` and click `OK`. This will open the Windows Startup folder in File Explorer.
+* Using the right mouse button, drag `Winverter2.exe` from its current location into the Startup folder.
+* Release the mouse button and select `Create shortcut here` from the menu that appears.
+
+Winverter2 will now launch automatically each time you log in to Windows.
+
+If you later decide that you no longer want Winverter2 to start automatically, simply delete the shortcut from the Startup folder. This will not affect the application itself.
